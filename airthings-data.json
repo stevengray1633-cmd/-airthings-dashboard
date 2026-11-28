@@ -1,20 +1,20 @@
 {
-  "updated": "2026-11-28T13:47:53.876439+00:00",
+  "updated": "2026-11-28T14:38:37.819841+00:00",
   "devices": {
     "2930125849": {
       "name": "Airthings 1 DFX",
       "readings": {
         "data": {
-          "time": 1795873456,
+          "time": 1795876457,
           "battery": 94,
-          "co2": 438.0,
-          "humidity": 32.0,
-          "pressure": 1014.0,
+          "co2": 436.0,
+          "humidity": 33.0,
+          "pressure": 1013.0,
           "radonShortTermAvg": 22.0,
           "relayDeviceType": "hub",
           "rssi": -48,
           "temp": 23.1,
-          "voc": 129.0
+          "voc": 144.0
         }
       }
     },
@@ -22,18 +22,18 @@
       "name": "DH MFRs",
       "readings": {
         "data": {
-          "time": 1795873513,
+          "time": 1795876512,
           "battery": 0,
-          "co2": 421.0,
+          "co2": 414.0,
           "humidity": 33.0,
           "pm1": 0.0,
           "pm25": 0.0,
-          "pressure": 1015.0,
-          "radonShortTermAvg": 12.0,
+          "pressure": 1014.0,
+          "radonShortTermAvg": 11.0,
           "relayDeviceType": "hub",
           "rssi": 0,
-          "temp": 21.7,
-          "voc": 82.0
+          "temp": 21.8,
+          "voc": 74.0
         }
       }
     },
@@ -41,18 +41,18 @@
       "name": "View Plus DFX",
       "readings": {
         "data": {
-          "time": 1795873444,
+          "time": 1795876598,
           "battery": 100,
-          "co2": 436.0,
+          "co2": 427.0,
           "humidity": 31.0,
-          "pm1": 1.0,
-          "pm25": 1.0,
-          "pressure": 1015.0,
-          "radonShortTermAvg": 8.0,
+          "pm1": 2.0,
+          "pm25": 2.0,
+          "pressure": 1014.0,
+          "radonShortTermAvg": 10.0,
           "relayDeviceType": "hub",
           "rssi": 0,
           "temp": 22.8,
-          "voc": 77.0
+          "voc": 96.0
         }
       }
     },
@@ -60,18 +60,18 @@
       "name": "Mastering",
       "readings": {
         "data": {
-          "time": 1795873578,
+          "time": 1795876577,
           "battery": 0,
-          "co2": 617.0,
+          "co2": 534.0,
           "humidity": 34.0,
           "pm1": 0.0,
           "pm25": 0.0,
-          "pressure": 1015.0,
+          "pressure": 1014.0,
           "radonShortTermAvg": 5.0,
           "relayDeviceType": "hub",
           "rssi": 0,
           "temp": 22.8,
-          "voc": 66.0
+          "voc": 51.0
         }
       }
     }
