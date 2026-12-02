@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-02T20:02:58.869967+00:00",
+  "updated": "2026-12-02T22:05:06.197568+00:00",
   "devices": {
     "2930125849": {
       "name": "Airthings 1 DFX",
       "readings": {
         "data": {
-          "time": 1796241562,
+          "time": 1796248761,
           "battery": 94,
-          "co2": 472.0,
-          "humidity": 43.0,
-          "pressure": 1023.0,
-          "radonShortTermAvg": 12.0,
+          "co2": 455.0,
+          "humidity": 42.0,
+          "pressure": 1025.0,
+          "radonShortTermAvg": 10.0,
           "relayDeviceType": "hub",
           "rssi": -45,
-          "temp": 24.2,
-          "voc": 71.0
+          "temp": 23.8,
+          "voc": 46.0
         }
       }
     },
@@ -22,18 +22,18 @@
       "name": "DH MFRs",
       "readings": {
         "data": {
-          "time": 1796241624,
+          "time": 1796248977,
           "battery": 0,
-          "co2": 521.0,
-          "humidity": 39.0,
+          "co2": 478.0,
+          "humidity": 38.0,
           "pm1": 0.0,
-          "pm25": 1.0,
-          "pressure": 1025.0,
-          "radonShortTermAvg": 13.0,
+          "pm25": 0.0,
+          "pressure": 1027.0,
+          "radonShortTermAvg": 11.0,
           "relayDeviceType": "hub",
           "rssi": 0,
-          "temp": 25.6,
-          "voc": 137.0
+          "temp": 25.2,
+          "voc": 93.0
         }
       }
     },
@@ -41,18 +41,18 @@
       "name": "View Plus DFX",
       "readings": {
         "data": {
-          "time": 1796241548,
+          "time": 1796248901,
           "battery": 100,
-          "co2": 456.0,
-          "humidity": 38.0,
-          "pm1": 1.0,
-          "pm25": 1.0,
-          "pressure": 1024.0,
+          "co2": 455.0,
+          "humidity": 37.0,
+          "pm1": 0.0,
+          "pm25": 0.0,
+          "pressure": 1026.0,
           "radonShortTermAvg": 3.0,
           "relayDeviceType": "hub",
           "rssi": 0,
-          "temp": 24.6,
-          "voc": 182.0
+          "temp": 24.1,
+          "voc": 100.0
         }
       }
     },
@@ -60,18 +60,18 @@
       "name": "Mastering",
       "readings": {
         "data": {
-          "time": 1796241231,
+          "time": 1796248879,
           "battery": 0,
-          "co2": 764.0,
-          "humidity": 46.0,
+          "co2": 499.0,
+          "humidity": 43.0,
           "pm1": 0.0,
           "pm25": 0.0,
-          "pressure": 1024.0,
-          "radonShortTermAvg": 3.0,
+          "pressure": 1026.0,
+          "radonShortTermAvg": 2.0,
           "relayDeviceType": "hub",
           "rssi": 0,
-          "temp": 23.6,
-          "voc": 106.0
+          "temp": 23.4,
+          "voc": 67.0
         }
       }
     }
