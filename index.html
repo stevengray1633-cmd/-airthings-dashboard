@@ -34,7 +34,7 @@ header {
 
 .brand h1 {
     color: #ff003b;
-    font-size: 52px;
+    font-size: 65px;
     font-weight: 900;
     letter-spacing: -2px;
     margin: 0;
@@ -43,7 +43,7 @@ header {
 
 .subtitle {
     color: #9ac8ff;
-    font-size: 16px;
+    font-size: 20px;
     margin-top: 7px;
 }
 
@@ -61,7 +61,7 @@ header {
 
 .building-title {
     color: #ffffff;
-    font-size: 32px;
+    font-size: 40px;
     font-weight: 800;
     margin: 32px 0 18px;
 }
@@ -84,13 +84,13 @@ header {
 }
 
 .device-name {
-    font-size: 19px;
+    font-size: 23.75px;
     font-weight: bold;
     margin-bottom: 7px;
 }
 
 .device-type {
-    font-size: 13px;
+    font-size: 16.25px;
     color: #9ac8ff;
 }
 
@@ -103,12 +103,12 @@ header {
 
 .metric-label {
     color: #9ac8ff;
-    font-size: 13px;
+    font-size: 16.25px;
     margin-bottom: 8px;
 }
 
 .metric-value {
-    font-size: 25px;
+    font-size: 31.25px;
     font-weight: bold;
     color: #ffffff;
     white-space: nowrap;
@@ -116,13 +116,13 @@ header {
 
 .metric-icon {
     color: #8bc4ff;
-    font-size: 21px;
+    font-size: 26.25px;
     margin-right: 6px;
 }
 
 .metric-unit {
     color: #9ac8ff;
-    font-size: 12px;
+    font-size: 15px;
     margin-top: 7px;
 }
 
@@ -142,9 +142,17 @@ header {
 
 footer {
     color: #9ac8ff;
-    font-size: 13px;
+    font-size: 16.25px;
     margin-top: 28px;
     line-height: 1.8;
+}
+
+/* Keep all four devices and the footer visible on shorter signage screens. */
+@media (min-width: 1101px) and (max-height: 1080px) {
+    .building-title { margin: 24px 0 14px; }
+    .device { padding-block: 12px; }
+    .metric { padding-block: 6px; }
+    footer { margin-top: 20px; }
 }
 
 /* TABLET SCREENS */
@@ -169,11 +177,11 @@ footer {
 
 @media (max-width: 600px) {
     .brand h1 {
-        font-size: 38px;
+        font-size: 47.5px;
     }
 
     .building-title {
-        font-size: 25px;
+        font-size: 31.25px;
     }
 
     .logo {
@@ -187,6 +195,14 @@ footer {
 
     .device {
         grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media (max-width: 420px) {
+    header { gap: 12px; }
+    .logo {
+        width: clamp(78px, 26vw, 108px);
+        height: auto;
+        aspect-ratio: 1;
     }
 }
 </style>
