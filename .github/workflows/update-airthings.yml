@@ -4,7 +4,7 @@ name: Update Airthings Dashboard
 on:
   workflow_dispatch:
   schedule:
-    - cron: "12,27,42,57 * * * *"
+    - cron: "12,42 * * * *"
   push:
     branches:
       - main
