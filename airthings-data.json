@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T01:02:16.811607+00:00",
+  "updated": "2026-12-14T02:02:43.863209+00:00",
   "devices": {
     "2930125849": {
       "name": "Airthings 1 DFX",
@@ -12,7 +12,6 @@
           "pressure": 1018.0,
           "radonShortTermAvg": 6.0,
           "relayDeviceType": "hub",
-          "rssi": -42,
           "temp": 23.4,
           "voc": 59.0
         }
@@ -31,7 +30,6 @@
           "pressure": 1019.0,
           "radonShortTermAvg": 12.0,
           "relayDeviceType": "hub",
-          "rssi": 0,
           "temp": 22.0,
           "voc": 84.0
         }
@@ -50,7 +48,6 @@
           "pressure": 1019.0,
           "radonShortTermAvg": 5.0,
           "relayDeviceType": "hub",
-          "rssi": 0,
           "temp": 23.9,
           "voc": 51.0
         }
