@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-15T05:03:53.174414+00:00",
+  "updated": "2026-12-15T06:04:25.523558+00:00",
   "devices": {
     "2930125849": {
       "name": "Airthings 1 DFX",
       "readings": {
         "data": {
-          "time": 1797310773,
+          "time": 1797314373,
           "battery": 94,
-          "co2": 428.0,
+          "co2": 429.0,
           "humidity": 40.0,
           "pressure": 1019.0,
           "radonShortTermAvg": 10.0,
           "relayDeviceType": "hub",
-          "rssi": -44,
-          "temp": 24.5,
-          "voc": 195.0
+          "rssi": -43,
+          "temp": 24.4,
+          "voc": 174.0
         }
       }
     },
@@ -22,9 +22,9 @@
       "name": "DH MFRs",
       "readings": {
         "data": {
-          "time": 1797310982,
+          "time": 1797314582,
           "battery": 0,
-          "co2": 422.0,
+          "co2": 420.0,
           "humidity": 41.0,
           "pm1": 0.0,
           "pm25": 0.0,
@@ -33,7 +33,7 @@
           "relayDeviceType": "hub",
           "rssi": 0,
           "temp": 23.1,
-          "voc": 85.0
+          "voc": 99.0
         }
       }
     },
@@ -41,9 +41,9 @@
       "name": "View Plus DFX",
       "readings": {
         "data": {
-          "time": 1797310911,
+          "time": 1797314511,
           "battery": 100,
-          "co2": 420.0,
+          "co2": 427.0,
           "humidity": 36.0,
           "pm1": 0.0,
           "pm25": 0.0,
@@ -52,7 +52,7 @@
           "relayDeviceType": "hub",
           "rssi": 0,
           "temp": 25.0,
-          "voc": 119.0
+          "voc": 127.0
         }
       }
     },
@@ -60,9 +60,9 @@
       "name": "Mastering",
       "readings": {
         "data": {
-          "time": 1797310885,
+          "time": 1797314338,
           "battery": 0,
-          "co2": 457.0,
+          "co2": 465.0,
           "humidity": 42.0,
           "pm1": 0.0,
           "pm25": 0.0,
@@ -70,8 +70,8 @@
           "radonShortTermAvg": 0.0,
           "relayDeviceType": "hub",
           "rssi": 0,
-          "temp": 23.2,
-          "voc": 69.0
+          "temp": 23.1,
+          "voc": 55.0
         }
       }
     }
