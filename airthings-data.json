@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-15T20:37:10.729033+00:00",
+  "updated": "2026-12-15T21:37:40.035789+00:00",
   "devices": {
     "2930125849": {
       "name": "Airthings 1 DFX",
       "readings": {
         "data": {
-          "time": 1797366874,
+          "time": 1797370474,
           "battery": 94,
-          "co2": 444.0,
+          "co2": 435.0,
           "humidity": 41.0,
-          "pressure": 1017.0,
+          "pressure": 1016.0,
           "radonShortTermAvg": 6.0,
           "relayDeviceType": "hub",
           "rssi": -44,
           "temp": 24.6,
-          "voc": 198.0
+          "voc": 169.0
         }
       }
     },
@@ -22,9 +22,9 @@
       "name": "DH MFRs",
       "readings": {
         "data": {
-          "time": 1797366930,
+          "time": 1797370530,
           "battery": 0,
-          "co2": 436.0,
+          "co2": 466.0,
           "humidity": 40.0,
           "pm1": 0.0,
           "pm25": 0.0,
@@ -33,7 +33,7 @@
           "relayDeviceType": "hub",
           "rssi": 0,
           "temp": 24.1,
-          "voc": 125.0
+          "voc": 130.0
         }
       }
     },
@@ -41,18 +41,18 @@
       "name": "View Plus DFX",
       "readings": {
         "data": {
-          "time": 1797366859,
+          "time": 1797370460,
           "battery": 100,
-          "co2": 425.0,
+          "co2": 430.0,
           "humidity": 37.0,
-          "pm1": 1.0,
-          "pm25": 1.0,
-          "pressure": 1018.0,
+          "pm1": 0.0,
+          "pm25": 0.0,
+          "pressure": 1017.0,
           "radonShortTermAvg": 5.0,
           "relayDeviceType": "hub",
           "rssi": 0,
           "temp": 25.3,
-          "voc": 184.0
+          "voc": 174.0
         }
       }
     },
@@ -60,10 +60,10 @@
       "name": "Mastering",
       "readings": {
         "data": {
-          "time": 1797366837,
+          "time": 1797370437,
           "battery": 0,
-          "co2": 576.0,
-          "humidity": 44.0,
+          "co2": 579.0,
+          "humidity": 43.0,
           "pm1": 0.0,
           "pm25": 0.0,
           "pressure": 1018.0,
