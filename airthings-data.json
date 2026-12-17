@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-17T21:04:08.787944+00:00",
+  "updated": "2026-12-17T21:10:20.772690+00:00",
   "devices": {
     "2930125849": {
       "name": "Airthings 1 DFX",
       "readings": {
         "data": {
-          "time": 1797541176,
+          "time": 1797541476,
           "battery": 94,
-          "co2": 428.0,
-          "humidity": 37.0,
+          "co2": 426.0,
+          "humidity": 38.0,
           "pressure": 998.0,
           "radonShortTermAvg": 8.0,
           "relayDeviceType": "hub",
@@ -22,9 +22,9 @@
       "name": "DH MFRs",
       "readings": {
         "data": {
-          "time": 1797541384,
+          "time": 1797541686,
           "battery": 0,
-          "co2": 426.0,
+          "co2": 414.0,
           "humidity": 36.0,
           "pm1": 0.0,
           "pm25": 0.0,
@@ -33,7 +33,7 @@
           "relayDeviceType": "hub",
           "rssi": 0,
           "temp": 22.3,
-          "voc": 148.0
+          "voc": 152.0
         }
       }
     },
@@ -41,9 +41,9 @@
       "name": "View Plus DFX",
       "readings": {
         "data": {
-          "time": 1797541315,
+          "time": 1797541615,
           "battery": 100,
-          "co2": 446.0,
+          "co2": 454.0,
           "humidity": 33.0,
           "pm1": 0.0,
           "pm25": 0.0,
@@ -52,7 +52,7 @@
           "relayDeviceType": "hub",
           "rssi": 0,
           "temp": 23.1,
-          "voc": 88.0
+          "voc": 109.0
         }
       }
     },
@@ -60,18 +60,18 @@
       "name": "Mastering",
       "readings": {
         "data": {
-          "time": 1797541286,
+          "time": 1797541739,
           "battery": 0,
-          "co2": 534.0,
+          "co2": 533.0,
           "humidity": 35.0,
-          "pm1": 1.0,
-          "pm25": 1.0,
+          "pm1": 0.0,
+          "pm25": 0.0,
           "pressure": 999.0,
           "radonShortTermAvg": 0.0,
           "relayDeviceType": "hub",
           "rssi": 0,
           "temp": 23.3,
-          "voc": 237.0
+          "voc": 254.0
         }
       }
     }
