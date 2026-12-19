@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-19T17:13:41.991278+00:00",
+  "updated": "2026-12-19T17:35:30.895198+00:00",
   "devices": {
     "2930125849": {
       "name": "Airthings 1 DFX",
       "readings": {
         "data": {
-          "time": 1797700178,
+          "time": 1797701678,
           "battery": 94,
-          "co2": 437.0,
+          "co2": 436.0,
           "humidity": 36.0,
           "pressure": 977.0,
           "radonShortTermAvg": 4.0,
           "relayDeviceType": "hub",
           "rssi": -43,
           "temp": 22.1,
-          "voc": 61.0
+          "voc": 52.0
         }
       }
     },
@@ -22,18 +22,18 @@
       "name": "DH MFRs",
       "readings": {
         "data": {
-          "time": 1797700385,
+          "time": 1797701585,
           "battery": 0,
-          "co2": 558.0,
+          "co2": 539.0,
           "humidity": 37.0,
           "pm1": 0.0,
           "pm25": 0.0,
           "pressure": 978.0,
-          "radonShortTermAvg": 4.0,
+          "radonShortTermAvg": 7.0,
           "relayDeviceType": "hub",
           "rssi": 0,
           "temp": 23.1,
-          "voc": 218.0
+          "voc": 199.0
         }
       }
     },
@@ -41,9 +41,9 @@
       "name": "View Plus DFX",
       "readings": {
         "data": {
-          "time": 1797700330,
+          "time": 1797701675,
           "battery": 100,
-          "co2": 442.0,
+          "co2": 428.0,
           "humidity": 32.0,
           "pm1": 1.0,
           "pm25": 1.0,
@@ -60,9 +60,9 @@
       "name": "Mastering",
       "readings": {
         "data": {
-          "time": 1797700140,
+          "time": 1797701043,
           "battery": 0,
-          "co2": 514.0,
+          "co2": 512.0,
           "humidity": 33.0,
           "pm1": 0.0,
           "pm25": 0.0,
@@ -70,8 +70,8 @@
           "radonShortTermAvg": 0.0,
           "relayDeviceType": "hub",
           "rssi": 0,
-          "temp": 23.3,
-          "voc": 175.0
+          "temp": 23.2,
+          "voc": 138.0
         }
       }
     }
