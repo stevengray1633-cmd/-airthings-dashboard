@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T21:33:38.321191+00:00",
+  "updated": "2026-12-25T21:34:30.485998+00:00",
   "devices": {
     "2930125849": {
       "name": "Airthings 1 DFX",
@@ -22,9 +22,9 @@
       "name": "DH MFRs",
       "readings": {
         "data": {
-          "time": 1798234270,
+          "time": 1798234417,
           "battery": 0,
-          "co2": 433.0,
+          "co2": 435.0,
           "humidity": 39.0,
           "pm1": 0.0,
           "pm25": 0.0,
@@ -60,18 +60,18 @@
       "name": "Mastering",
       "readings": {
         "data": {
-          "time": 1798234142,
+          "time": 1798234442,
           "battery": 0,
-          "co2": 432.0,
+          "co2": 456.0,
           "humidity": 44.0,
-          "pm1": 1.0,
-          "pm25": 1.0,
+          "pm1": 0.0,
+          "pm25": 0.0,
           "pressure": 1026.0,
           "radonShortTermAvg": 2.0,
           "relayDeviceType": "hub",
           "rssi": 0,
           "temp": 23.1,
-          "voc": 48.0
+          "voc": 47.0
         }
       }
     }
