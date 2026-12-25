@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-25T06:04:25.721885+00:00",
+  "updated": "2026-12-25T07:05:07.723977+00:00",
   "devices": {
     "2930125849": {
       "name": "Airthings 1 DFX",
       "readings": {
         "data": {
-          "time": 1798178383,
+          "time": 1798182283,
           "battery": 94,
-          "co2": 458.0,
+          "co2": 461.0,
           "humidity": 44.0,
           "pressure": 1021.0,
           "radonShortTermAvg": 8.0,
           "relayDeviceType": "hub",
-          "rssi": -47,
+          "rssi": -48,
           "temp": 23.4,
-          "voc": 215.0
+          "voc": 191.0
         }
       }
     },
@@ -22,18 +22,18 @@
       "name": "DH MFRs",
       "readings": {
         "data": {
-          "time": 1798178617,
+          "time": 1798182218,
           "battery": 0,
-          "co2": 418.0,
+          "co2": 422.0,
           "humidity": 38.0,
           "pm1": 0.0,
           "pm25": 0.0,
-          "pressure": 1022.0,
+          "pressure": 1023.0,
           "radonShortTermAvg": 7.0,
           "relayDeviceType": "hub",
           "rssi": 0,
-          "temp": 23.8,
-          "voc": 102.0
+          "temp": 24.2,
+          "voc": 118.0
         }
       }
     },
@@ -41,9 +41,9 @@
       "name": "View Plus DFX",
       "readings": {
         "data": {
-          "time": 1798178532,
+          "time": 1798182279,
           "battery": 100,
-          "co2": 447.0,
+          "co2": 452.0,
           "humidity": 40.0,
           "pm1": 0.0,
           "pm25": 0.0,
@@ -52,7 +52,7 @@
           "relayDeviceType": "hub",
           "rssi": 0,
           "temp": 24.1,
-          "voc": 77.0
+          "voc": 84.0
         }
       }
     },
@@ -60,9 +60,9 @@
       "name": "Mastering",
       "readings": {
         "data": {
-          "time": 1798178489,
+          "time": 1798182090,
           "battery": 0,
-          "co2": 415.0,
+          "co2": 425.0,
           "humidity": 44.0,
           "pm1": 0.0,
           "pm25": 0.0,
@@ -71,7 +71,7 @@
           "relayDeviceType": "hub",
           "rssi": 0,
           "temp": 22.9,
-          "voc": 68.0
+          "voc": 57.0
         }
       }
     }
