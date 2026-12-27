@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T16:35:00.986746+00:00",
+  "updated": "2026-12-27T16:36:41.650763+00:00",
   "devices": {
     "2930125849": {
       "name": "Airthings 1 DFX",
@@ -22,7 +22,7 @@
       "name": "DH MFRs",
       "readings": {
         "data": {
-          "time": 1798389219,
+          "time": 1798389372,
           "battery": 0,
           "co2": 412.0,
           "humidity": 33.0,
@@ -33,7 +33,7 @@
           "relayDeviceType": "hub",
           "rssi": 0,
           "temp": 24.0,
-          "voc": 59.0
+          "voc": 53.0
         }
       }
     },
