@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-28T06:04:39.456886+00:00",
+  "updated": "2026-12-28T07:05:23.423486+00:00",
   "devices": {
     "2930125849": {
       "name": "Airthings 1 DFX",
       "readings": {
         "data": {
-          "time": 1798437586,
+          "time": 1798441486,
           "battery": 94,
-          "co2": 435.0,
+          "co2": 439.0,
           "humidity": 39.0,
           "pressure": 1016.0,
           "radonShortTermAvg": 4.0,
           "relayDeviceType": "hub",
-          "rssi": -49,
+          "rssi": -48,
           "temp": 23.2,
-          "voc": 184.0
+          "voc": 169.0
         }
       }
     },
@@ -22,18 +22,18 @@
       "name": "DH MFRs",
       "readings": {
         "data": {
-          "time": 1798437818,
+          "time": 1798441418,
           "battery": 0,
-          "co2": 454.0,
-          "humidity": 40.0,
+          "co2": 453.0,
+          "humidity": 41.0,
           "pm1": 0.0,
           "pm25": 0.0,
           "pressure": 1018.0,
           "radonShortTermAvg": 8.0,
           "relayDeviceType": "hub",
           "rssi": 0,
-          "temp": 18.4,
-          "voc": 95.0
+          "temp": 20.8,
+          "voc": 120.0
         }
       }
     },
@@ -41,10 +41,10 @@
       "name": "View Plus DFX",
       "readings": {
         "data": {
-          "time": 1798437735,
+          "time": 1798441483,
           "battery": 100,
-          "co2": 439.0,
-          "humidity": 35.0,
+          "co2": 432.0,
+          "humidity": 34.0,
           "pm1": 0.0,
           "pm25": 0.0,
           "pressure": 1017.0,
@@ -52,7 +52,7 @@
           "relayDeviceType": "hub",
           "rssi": 0,
           "temp": 23.9,
-          "voc": 127.0
+          "voc": 120.0
         }
       }
     },
@@ -60,18 +60,18 @@
       "name": "Mastering",
       "readings": {
         "data": {
-          "time": 1798437243,
+          "time": 1798440990,
           "battery": 0,
-          "co2": 451.0,
-          "humidity": 38.0,
+          "co2": 439.0,
+          "humidity": 37.0,
           "pm1": 0.0,
           "pm25": 0.0,
           "pressure": 1017.0,
           "radonShortTermAvg": 3.0,
           "relayDeviceType": "hub",
           "rssi": 0,
-          "temp": 22.8,
-          "voc": 100.0
+          "temp": 22.6,
+          "voc": 87.0
         }
       }
     }
